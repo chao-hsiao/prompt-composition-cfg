@@ -1,0 +1,275 @@
+[
+  {
+    "prompt_id": 5,
+    "tag": "single_object",
+    "include": [
+      {
+        "class": "suitcase",
+        "count": 1
+      }
+    ],
+    "prompt": "a photo of a suitcase"
+  },
+  {
+    "prompt_id": 42,
+    "tag": "single_object",
+    "include": [
+      {
+        "class": "frisbee",
+        "count": 1
+      }
+    ],
+    "prompt": "a photo of a frisbee"
+  },
+  {
+    "prompt_id": 70,
+    "tag": "single_object",
+    "include": [
+      {
+        "class": "apple",
+        "count": 1
+      }
+    ],
+    "prompt": "a photo of an apple"
+  },
+  {
+    "prompt_id": 154,
+    "tag": "two_object",
+    "include": [
+      {
+        "class": "bowl",
+        "count": 1
+      },
+      {
+        "class": "skis",
+        "count": 1
+      }
+    ],
+    "prompt": "a photo of a bowl and a skis"
+  },
+  {
+    "prompt_id": 98,
+    "tag": "two_object",
+    "include": [
+      {
+        "class": "couch",
+        "count": 1
+      },
+      {
+        "class": "horse",
+        "count": 1
+      }
+    ],
+    "prompt": "a photo of a couch and a horse"
+  },
+  {
+    "prompt_id": 140,
+    "tag": "two_object",
+    "include": [
+      {
+        "class": "book",
+        "count": 1
+      },
+      {
+        "class": "baseball bat",
+        "count": 1
+      }
+    ],
+    "prompt": "a photo of a book and a baseball bat"
+  },
+  {
+    "prompt_id": 253,
+    "tag": "counting",
+    "include": [
+      {
+        "class": "parking meter",
+        "count": 2
+      }
+    ],
+    "exclude": [
+      {
+        "class": "parking meter",
+        "count": 3
+      }
+    ],
+    "prompt": "a photo of two parking meters"
+  },
+  {
+    "prompt_id": 217,
+    "tag": "counting",
+    "include": [
+      {
+        "class": "book",
+        "count": 3
+      }
+    ],
+    "exclude": [
+      {
+        "class": "book",
+        "count": 4
+      }
+    ],
+    "prompt": "a photo of three books"
+  },
+  {
+    "prompt_id": 185,
+    "tag": "counting",
+    "include": [
+      {
+        "class": "tie",
+        "count": 2
+      }
+    ],
+    "exclude": [
+      {
+        "class": "tie",
+        "count": 3
+      }
+    ],
+    "prompt": "a photo of two ties"
+  },
+  {
+    "prompt_id": 319,
+    "tag": "colors",
+    "include": [
+      {
+        "class": "orange",
+        "count": 1,
+        "color": "brown"
+      }
+    ],
+    "prompt": "a photo of a brown orange"
+  },
+  {
+    "prompt_id": 331,
+    "tag": "colors",
+    "include": [
+      {
+        "class": "refrigerator",
+        "count": 1,
+        "color": "black"
+      }
+    ],
+    "prompt": "a photo of a black refrigerator"
+  },
+  {
+    "prompt_id": 320,
+    "tag": "colors",
+    "include": [
+      {
+        "class": "clock",
+        "count": 1,
+        "color": "green"
+      }
+    ],
+    "prompt": "a photo of a green clock"
+  },
+  {
+    "prompt_id": 430,
+    "tag": "position",
+    "include": [
+      {
+        "class": "bear",
+        "count": 1
+      },
+      {
+        "class": "baseball glove",
+        "count": 1,
+        "position": [
+          "right of",
+          0
+        ]
+      }
+    ],
+    "prompt": "a photo of a baseball glove right of a bear"
+  },
+  {
+    "prompt_id": 383,
+    "tag": "position",
+    "include": [
+      {
+        "class": "bench",
+        "count": 1
+      },
+      {
+        "class": "computer mouse",
+        "count": 1,
+        "position": [
+          "left of",
+          0
+        ]
+      }
+    ],
+    "prompt": "a photo of a computer mouse left of a bench"
+  },
+  {
+    "prompt_id": 414,
+    "tag": "position",
+    "include": [
+      {
+        "class": "backpack",
+        "count": 1
+      },
+      {
+        "class": "cat",
+        "count": 1,
+        "position": [
+          "below",
+          0
+        ]
+      }
+    ],
+    "prompt": "a photo of a cat below a backpack"
+  },
+  {
+    "prompt_id": 516,
+    "tag": "color_attr",
+    "include": [
+      {
+        "class": "motorcycle",
+        "count": 1,
+        "color": "orange"
+      },
+      {
+        "class": "donut",
+        "count": 1,
+        "color": "pink"
+      }
+    ],
+    "prompt": "a photo of an orange motorcycle and a pink donut"
+  },
+  {
+    "prompt_id": 484,
+    "tag": "color_attr",
+    "include": [
+      {
+        "class": "handbag",
+        "count": 1,
+        "color": "white"
+      },
+      {
+        "class": "giraffe",
+        "count": 1,
+        "color": "red"
+      }
+    ],
+    "prompt": "a photo of a white handbag and a red giraffe"
+  },
+  {
+    "prompt_id": 532,
+    "tag": "color_attr",
+    "include": [
+      {
+        "class": "backpack",
+        "count": 1,
+        "color": "purple"
+      },
+      {
+        "class": "umbrella",
+        "count": 1,
+        "color": "white"
+      }
+    ],
+    "prompt": "a photo of a purple backpack and a white umbrella"
+  }
+]

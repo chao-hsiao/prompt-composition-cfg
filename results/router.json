@@ -1,0 +1,19 @@
+{
+  "universal": "full_6",
+  "by_task": {
+    "single_object": "full_6",
+    "two_object": "full_6",
+    "counting": "full_6",
+    "colors": "full_6",
+    "position": "full_6",
+    "color_attr": "full_6"
+  },
+  "calibration_n": 18,
+  "holdout": {
+    "n": 12,
+    "universal_pass": 6,
+    "task_conditioned_pass": 6,
+    "task_wins": 0,
+    "task_losses": 0
+  }
+}

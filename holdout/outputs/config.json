@@ -1,0 +1,52 @@
+{
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "gamma": 11.0,
+  "budget": 12,
+  "resolution": 512,
+  "scheduler": "DDIM eta=0",
+  "policies": {
+    "full_6": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "early_4of8": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "early_5of7": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "late_4of8": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "torch": "2.9.1",
+  "device": "mps",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "batch": 1,
+  "seed_formula": "20261221 + 1000*replicate + prompt_id"
+}

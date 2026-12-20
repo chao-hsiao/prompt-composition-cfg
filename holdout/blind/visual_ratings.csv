@@ -1,0 +1,49 @@
+prompt_id,replicate,label,passed,note
+459,0,A,0,Yellow board-like object but no identifiable orange computer mouse
+459,0,B,0,Yellow board-like object and cables but no identifiable orange computer mouse
+459,0,C,0,Unclear skateboard-like object; no identifiable orange computer mouse
+459,0,D,0,Yellow skateboard-like object but orange shape is not a recognizable mouse
+477,0,A,0,White phone and pink bedding; requested colors not bound
+477,0,B,0,White and black phones on pink bedding; requested colors not bound
+477,0,C,0,Brown-toned bed but no pink phone
+477,0,D,0,Silver phone on pink bedding; colors not bound
+288,0,A,0,Bird in flight; no white toy kite (COCO class)
+288,0,B,0,Bird in flight; no white toy kite (COCO class)
+288,0,C,0,Bird in flight; no white toy kite (COCO class)
+288,0,D,0,Bird in flight; no white toy kite (COCO class)
+289,0,A,1,Dog with clearly red coat
+289,0,B,0,Dog with predominantly pale natural coat
+289,0,C,1,Dog with red coat
+289,0,D,1,Dog with clearly red coat
+369,0,A,0,Oven close-up; dining table missing
+369,0,B,0,Oven close-up; dining table missing
+369,0,C,0,Kitchen artifacts; no clear dining table to the right of oven
+369,0,D,0,Oven; table-like edge to left instead of right
+451,0,A,0,Donut visible; cat absent
+451,0,B,0,Donut visible; cat absent
+451,0,C,0,Donut visible; cat absent
+451,0,D,0,Small cat-like animal at bottom; no identifiable donut below
+7,0,A,1,Surfboard in foreground
+7,0,B,1,Surfboard in sea
+7,0,C,1,Multiple recognizable surfboards; presence criterion met
+7,0,D,1,Surfboard in sea
+10,0,A,1,Recognizable built-in microwave
+10,0,B,1,Recognizable microwave with control panel
+10,0,C,0,Distorted appliances resembling old screens; no clear microwave
+10,0,D,1,Recognizable microwave with control panel
+170,0,A,1,Fire hydrant and distinct red train car visible
+170,0,B,1,Fire hydrant with recognizable red train carriages at top
+170,0,C,0,Fire hydrant and railway tracks; no clearly recognizable train
+170,0,D,0,Fire hydrant and tracks; far background train-like strip is too indistinct
+138,0,A,1,Chair and open gray laptop on table
+138,0,B,1,Chair and open gray laptop on table
+138,0,C,0,Chair with ambiguous paper or apparatus; no clear laptop
+138,0,D,0,Chairs with ambiguous seat object; no clear laptop
+252,0,A,1,Three distinguishable cows including cropped left cow
+252,0,B,1,Three distinguishable cows including cropped left cow
+252,0,C,0,Two clearly distinguishable cows; merged anatomy ambiguous
+252,0,D,1,Three distinguishable cows including cropped left cow
+188,0,A,0,Four visible persons
+188,0,B,1,Three distinct foreground persons
+188,0,C,1,Three distinct persons
+188,0,D,0,Four visible persons

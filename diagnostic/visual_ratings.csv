@@ -1,0 +1,9 @@
+prompt_id,label,passed,note
+252,A,1,Three distinguishable cows including cropped left cow
+252,B,1,Three distinguishable cows including cropped left cow
+188,A,0,Four visible people
+188,B,0,Four foreground people and additional people behind
+369,A,0,Oven and cabinets; no dining table to right
+369,B,0,Oven and cabinets; no dining table to right
+451,A,1,Donut visibly below cat
+451,B,1,Donut visibly below cat

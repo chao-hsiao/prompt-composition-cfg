@@ -1,0 +1,184 @@
+[
+  {
+    "prompt_id": 7,
+    "tag": "single_object",
+    "include": [
+      {
+        "class": "surfboard",
+        "count": 1
+      }
+    ],
+    "prompt": "a photo of a surfboard"
+  },
+  {
+    "prompt_id": 10,
+    "tag": "single_object",
+    "include": [
+      {
+        "class": "microwave",
+        "count": 1
+      }
+    ],
+    "prompt": "a photo of a microwave"
+  },
+  {
+    "prompt_id": 170,
+    "tag": "two_object",
+    "include": [
+      {
+        "class": "fire hydrant",
+        "count": 1
+      },
+      {
+        "class": "train",
+        "count": 1
+      }
+    ],
+    "prompt": "a photo of a fire hydrant and a train"
+  },
+  {
+    "prompt_id": 138,
+    "tag": "two_object",
+    "include": [
+      {
+        "class": "chair",
+        "count": 1
+      },
+      {
+        "class": "laptop",
+        "count": 1
+      }
+    ],
+    "prompt": "a photo of a chair and a laptop"
+  },
+  {
+    "prompt_id": 252,
+    "tag": "counting",
+    "include": [
+      {
+        "class": "cow",
+        "count": 3
+      }
+    ],
+    "exclude": [
+      {
+        "class": "cow",
+        "count": 4
+      }
+    ],
+    "prompt": "a photo of three cows"
+  },
+  {
+    "prompt_id": 188,
+    "tag": "counting",
+    "include": [
+      {
+        "class": "person",
+        "count": 3
+      }
+    ],
+    "exclude": [
+      {
+        "class": "person",
+        "count": 4
+      }
+    ],
+    "prompt": "a photo of three persons"
+  },
+  {
+    "prompt_id": 288,
+    "tag": "colors",
+    "include": [
+      {
+        "class": "kite",
+        "count": 1,
+        "color": "white"
+      }
+    ],
+    "prompt": "a photo of a white kite"
+  },
+  {
+    "prompt_id": 289,
+    "tag": "colors",
+    "include": [
+      {
+        "class": "dog",
+        "count": 1,
+        "color": "red"
+      }
+    ],
+    "prompt": "a photo of a red dog"
+  },
+  {
+    "prompt_id": 369,
+    "tag": "position",
+    "include": [
+      {
+        "class": "oven",
+        "count": 1
+      },
+      {
+        "class": "dining table",
+        "count": 1,
+        "position": [
+          "right of",
+          0
+        ]
+      }
+    ],
+    "prompt": "a photo of a dining table right of an oven"
+  },
+  {
+    "prompt_id": 451,
+    "tag": "position",
+    "include": [
+      {
+        "class": "cat",
+        "count": 1
+      },
+      {
+        "class": "donut",
+        "count": 1,
+        "position": [
+          "below",
+          0
+        ]
+      }
+    ],
+    "prompt": "a photo of a donut below a cat"
+  },
+  {
+    "prompt_id": 459,
+    "tag": "color_attr",
+    "include": [
+      {
+        "class": "skateboard",
+        "count": 1,
+        "color": "yellow"
+      },
+      {
+        "class": "computer mouse",
+        "count": 1,
+        "color": "orange"
+      }
+    ],
+    "prompt": "a photo of a yellow skateboard and an orange computer mouse"
+  },
+  {
+    "prompt_id": 477,
+    "tag": "color_attr",
+    "include": [
+      {
+        "class": "bed",
+        "count": 1,
+        "color": "brown"
+      },
+      {
+        "class": "cell phone",
+        "count": 1,
+        "color": "pink"
+      }
+    ],
+    "prompt": "a photo of a brown bed and a pink cell phone"
+  }
+]

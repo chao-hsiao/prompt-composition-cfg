@@ -1,0 +1,9 @@
+prompt_id,tag,prompt,policy,seed,budget,seconds,image
+252,counting,a photo of three cows,full_19,20261473,38,10.39,252_full_19.png
+252,counting,a photo of three cows,early_13of25,20261473,38,10.436,252_early_13of25.png
+188,counting,a photo of three persons,full_19,20261409,38,10.278,188_full_19.png
+188,counting,a photo of three persons,early_13of25,20261409,38,10.336,188_early_13of25.png
+369,position,a photo of a dining table right of an oven,full_19,20261590,38,10.232,369_full_19.png
+369,position,a photo of a dining table right of an oven,early_13of25,20261590,38,10.309,369_early_13of25.png
+451,position,a photo of a donut below a cat,full_19,20261672,38,10.222,451_full_19.png
+451,position,a photo of a donut below a cat,early_13of25,20261672,38,10.319,451_early_13of25.png

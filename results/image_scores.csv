@@ -1,0 +1,73 @@
+prompt_id,tag,prompt,replicate,seed,policy,steps,guidance_steps,unet_evaluations,batch_size,seconds_per_image,image,visual_pass,visual_note,detector_pass
+516,color_attr,a photo of an orange motorcycle and a pink donut,0,20261737,full_6,6,6,12,1,8.044,516_r0_full_6.png,0,Pink and orange motorcycles; no pink donut,
+516,color_attr,a photo of an orange motorcycle and a pink donut,0,20261737,early_4of8,8,4,12,1,6.55,516_r0_early_4of8.png,0,Pink and orange motorcycles; no pink donut,
+516,color_attr,a photo of an orange motorcycle and a pink donut,0,20261737,early_5of7,7,5,12,1,3.684,516_r0_early_5of7.png,0,Pink and orange motorcycles; no pink donut,
+516,color_attr,a photo of an orange motorcycle and a pink donut,0,20261737,late_4of8,8,4,12,1,3.849,516_r0_late_4of8.png,0,Monochrome motorcycles; no pink donut,
+414,position,a photo of a cat below a backpack,0,20261635,full_6,6,6,12,1,3.624,414_r0_full_6.png,0,Cat next to green bag; no clear below relation,0
+414,position,a photo of a cat below a backpack,0,20261635,early_4of8,8,4,12,1,3.671,414_r0_early_4of8.png,0,Cat next to green bag; no clear below relation,0
+414,position,a photo of a cat below a backpack,0,20261635,early_5of7,7,5,12,1,3.643,414_r0_early_5of7.png,0,Cat next to green bag; no clear below relation,0
+414,position,a photo of a cat below a backpack,0,20261635,late_4of8,8,4,12,1,3.656,414_r0_late_4of8.png,0,Cat-like animal; backpack not clear,0
+42,single_object,a photo of a frisbee,0,20261263,full_6,6,6,12,1,3.693,042_r0_full_6.png,0,Abstract concentric pattern; no identifiable frisbee,0
+42,single_object,a photo of a frisbee,0,20261263,early_4of8,8,4,12,1,3.642,042_r0_early_4of8.png,0,Concentric abstract patterns; no identifiable frisbee,0
+42,single_object,a photo of a frisbee,0,20261263,early_5of7,7,5,12,1,3.667,042_r0_early_5of7.png,0,Concentric pattern with ornamental loops; no identifiable frisbee,0
+42,single_object,a photo of a frisbee,0,20261263,late_4of8,8,4,12,1,3.677,042_r0_late_4of8.png,0,Circular patterned image; no identifiable frisbee,0
+484,color_attr,a photo of a white handbag and a red giraffe,0,20261705,full_6,6,6,12,1,3.601,484_r0_full_6.png,1,Separate dark-red giraffe figure and white handbag,
+484,color_attr,a photo of a white handbag and a red giraffe,0,20261705,early_4of8,8,4,12,1,3.64,484_r0_early_4of8.png,1,Separate red giraffe figure and white handbag,
+484,color_attr,a photo of a white handbag and a red giraffe,0,20261705,early_5of7,7,5,12,1,3.65,484_r0_early_5of7.png,1,Separate red giraffe figure and white handbag,
+484,color_attr,a photo of a white handbag and a red giraffe,0,20261705,late_4of8,8,4,12,1,3.712,484_r0_late_4of8.png,0,Giraffe appears as brown-red flat pattern; no clearly separate red giraffe,
+532,color_attr,a photo of a purple backpack and a white umbrella,0,20261753,full_6,6,6,12,1,3.62,532_r0_full_6.png,0,Purple umbrella not white; purple backpack absent,
+532,color_attr,a photo of a purple backpack and a white umbrella,0,20261753,early_4of8,8,4,12,1,3.651,532_r0_early_4of8.png,0,Purple umbrella and pink-white belongings; requested binding missing,
+532,color_attr,a photo of a purple backpack and a white umbrella,0,20261753,early_5of7,7,5,12,1,3.655,532_r0_early_5of7.png,0,Purple umbrella and pink-white bag; colors swapped,
+532,color_attr,a photo of a purple backpack and a white umbrella,0,20261753,late_4of8,8,4,12,1,3.707,532_r0_late_4of8.png,0,Purple umbrella; no white umbrella or clear purple backpack,
+319,colors,a photo of a brown orange,0,20261540,full_6,6,6,12,1,3.706,319_r0_full_6.png,0,Orange fruit pieces with red-orange flesh,
+319,colors,a photo of a brown orange,0,20261540,early_4of8,8,4,12,1,3.755,319_r0_early_4of8.png,0,Orange fruit with red-orange flesh,
+319,colors,a photo of a brown orange,0,20261540,early_5of7,7,5,12,1,3.657,319_r0_early_5of7.png,0,Orange fruit with red-orange flesh and orange peel,
+319,colors,a photo of a brown orange,0,20261540,late_4of8,8,4,12,1,3.674,319_r0_late_4of8.png,0,No identifiable orange fruit,
+331,colors,a photo of a black refrigerator,0,20261552,full_6,6,6,12,1,3.615,331_r0_full_6.png,1,Recognizable refrigerator with black housing,
+331,colors,a photo of a black refrigerator,0,20261552,early_4of8,8,4,12,1,3.683,331_r0_early_4of8.png,1,Recognizable refrigerator with black housing,
+331,colors,a photo of a black refrigerator,0,20261552,early_5of7,7,5,12,1,3.733,331_r0_early_5of7.png,1,Recognizable refrigerator with black housing,
+331,colors,a photo of a black refrigerator,0,20261552,late_4of8,8,4,12,1,3.682,331_r0_late_4of8.png,0,Ambiguous display shelving; not clearly a black refrigerator,
+217,counting,a photo of three books,0,20261438,full_6,6,6,12,1,3.629,217_r0_full_6.png,0,Many books in stack and bookshelf,0
+217,counting,a photo of three books,0,20261438,early_4of8,8,4,12,1,3.669,217_r0_early_4of8.png,0,Many books in stack and bookshelf,0
+217,counting,a photo of three books,0,20261438,early_5of7,7,5,12,1,3.662,217_r0_early_5of7.png,0,Many books in stack and bookshelf,0
+217,counting,a photo of three books,0,20261438,late_4of8,8,4,12,1,3.701,217_r0_late_4of8.png,0,Many visible books including bookshelf,0
+253,counting,a photo of two parking meters,0,20261474,full_6,6,6,12,1,3.613,253_r0_full_6.png,0,Multiple meters including a foreground and background device,0
+253,counting,a photo of two parking meters,0,20261474,early_4of8,8,4,12,1,3.67,253_r0_early_4of8.png,0,Two full meters and a visible third cropped meter at right,0
+253,counting,a photo of two parking meters,0,20261474,early_5of7,7,5,12,1,3.669,253_r0_early_5of7.png,0,Two full meters and a visible third cropped meter at right,0
+253,counting,a photo of two parking meters,0,20261474,late_4of8,8,4,12,1,3.673,253_r0_late_4of8.png,0,Only one clearly identifiable meter,0
+430,position,a photo of a baseball glove right of a bear,0,20261651,full_6,6,6,12,1,3.627,430_r0_full_6.png,0,Baseball glove only; bear missing,0
+430,position,a photo of a baseball glove right of a bear,0,20261651,early_4of8,8,4,12,1,3.665,430_r0_early_4of8.png,0,Baseball glove only; bear missing,0
+430,position,a photo of a baseball glove right of a bear,0,20261651,early_5of7,7,5,12,1,3.653,430_r0_early_5of7.png,0,Baseball glove only; bear missing,0
+430,position,a photo of a baseball glove right of a bear,0,20261651,late_4of8,8,4,12,1,3.661,430_r0_late_4of8.png,0,Baseball glove only; bear missing,0
+70,single_object,a photo of an apple,0,20261291,full_6,6,6,12,1,3.606,070_r0_full_6.png,1,Green apple visible,1
+70,single_object,a photo of an apple,0,20261291,early_4of8,8,4,12,1,3.69,070_r0_early_4of8.png,1,Green apple visible; benchmark only requires at least one,1
+70,single_object,a photo of an apple,0,20261291,early_5of7,7,5,12,1,4.198,070_r0_early_5of7.png,1,Green apple visible,0
+70,single_object,a photo of an apple,0,20261291,late_4of8,8,4,12,1,3.94,070_r0_late_4of8.png,1,Green apple visible,1
+154,two_object,a photo of a bowl and a skis,0,20261375,full_6,6,6,12,1,3.682,154_r0_full_6.png,1,Visible bowl and skis,0
+154,two_object,a photo of a bowl and a skis,0,20261375,early_4of8,8,4,12,1,4.139,154_r0_early_4of8.png,1,Visible bowl and skis,0
+154,two_object,a photo of a bowl and a skis,0,20261375,early_5of7,7,5,12,1,3.704,154_r0_early_5of7.png,1,Visible bowl and skis,0
+154,two_object,a photo of a bowl and a skis,0,20261375,late_4of8,8,4,12,1,3.745,154_r0_late_4of8.png,0,Visible bowl; no recognizable skis,0
+320,colors,a photo of a green clock,0,20261541,full_6,6,6,12,1,4.507,320_r0_full_6.png,1,Recognizable clock with clearly green face and ring,
+320,colors,a photo of a green clock,0,20261541,early_4of8,8,4,12,1,3.918,320_r0_early_4of8.png,1,Recognizable clock with clearly green face,
+320,colors,a photo of a green clock,0,20261541,early_5of7,7,5,12,1,3.769,320_r0_early_5of7.png,1,Recognizable clock with green face,
+320,colors,a photo of a green clock,0,20261541,late_4of8,8,4,12,1,3.694,320_r0_late_4of8.png,0,Mostly gray clock with faint green background accents,
+185,counting,a photo of two ties,0,20261406,full_6,6,6,12,1,3.625,185_r0_full_6.png,0,More than two ties,0
+185,counting,a photo of two ties,0,20261406,early_4of8,8,4,12,1,3.775,185_r0_early_4of8.png,0,More than two ties,1
+185,counting,a photo of two ties,0,20261406,early_5of7,7,5,12,1,3.82,185_r0_early_5of7.png,0,More than two ties,0
+185,counting,a photo of two ties,0,20261406,late_4of8,8,4,12,1,3.882,185_r0_late_4of8.png,0,More than two ties,0
+383,position,a photo of a computer mouse left of a bench,0,20261604,full_6,6,6,12,1,4.081,383_r0_full_6.png,0,Computer mouse on the bench; not clearly left of it,0
+383,position,a photo of a computer mouse left of a bench,0,20261604,early_4of8,8,4,12,1,3.819,383_r0_early_4of8.png,0,Computer mouse on the bench; not clearly left of it,0
+383,position,a photo of a computer mouse left of a bench,0,20261604,early_5of7,7,5,12,1,3.747,383_r0_early_5of7.png,0,Computer mouse on the bench; not clearly left of it,0
+383,position,a photo of a computer mouse left of a bench,0,20261604,late_4of8,8,4,12,1,3.743,383_r0_late_4of8.png,0,Animal-like mouse beneath frame; required computer mouse missing,0
+5,single_object,a photo of a suitcase,0,20261226,full_6,6,6,12,1,3.756,005_r0_full_6.png,1,Recognizable red suitcase with handle at left edge,0
+5,single_object,a photo of a suitcase,0,20261226,early_4of8,8,4,12,1,3.772,005_r0_early_4of8.png,1,Recognizable red suitcase at left edge,1
+5,single_object,a photo of a suitcase,0,20261226,early_5of7,7,5,12,1,3.739,005_r0_early_5of7.png,1,Recognizable red suitcase with handle at left edge,0
+5,single_object,a photo of a suitcase,0,20261226,late_4of8,8,4,12,1,3.827,005_r0_late_4of8.png,1,Recognizable red suitcase at left edge,0
+98,two_object,a photo of a couch and a horse,0,20261319,full_6,6,6,12,1,3.665,098_r0_full_6.png,0,Couch and framed landscape; horse absent,0
+98,two_object,a photo of a couch and a horse,0,20261319,early_4of8,8,4,12,1,3.798,098_r0_early_4of8.png,0,Couch with cropped horse-like shape in picture; no separate horse,0
+98,two_object,a photo of a couch and a horse,0,20261319,early_5of7,7,5,12,1,3.763,098_r0_early_5of7.png,0,Couch with indistinct horse-like silhouette in framed art; no separate horse,0
+98,two_object,a photo of a couch and a horse,0,20261319,late_4of8,8,4,12,1,3.704,098_r0_late_4of8.png,0,Couch and cushions; no horse,0
+140,two_object,a photo of a book and a baseball bat,0,20261361,full_6,6,6,12,1,3.683,140_r0_full_6.png,0,Baseball-like implement and ambiguous page-like texture; no clearly identifiable book,0
+140,two_object,a photo of a book and a baseball bat,0,20261361,early_4of8,8,4,12,1,4.13,140_r0_early_4of8.png,0,Ball and rod; no clearly identifiable book and bat,0
+140,two_object,a photo of a book and a baseball bat,0,20261361,early_5of7,7,5,12,1,3.798,140_r0_early_5of7.png,0,Round object and rods; no clearly identifiable book,0
+140,two_object,a photo of a book and a baseball bat,0,20261361,late_4of8,8,4,12,1,3.971,140_r0_late_4of8.png,1,Books and upright recognizably tapered baseball bat with lettering,0

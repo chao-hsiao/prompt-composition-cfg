@@ -1,0 +1,9 @@
+prompt_id,tag,prompt,policy,seed,budget,seconds,image,label,b12_pass,b38_pass,note
+252,counting,a photo of three cows,full_19,20261473,38,10.39,252_full_19.png,A,1,1,Three distinguishable cows including cropped left cow
+252,counting,a photo of three cows,early_13of25,20261473,38,10.436,252_early_13of25.png,B,1,1,Three distinguishable cows including cropped left cow
+188,counting,a photo of three persons,early_13of25,20261409,38,10.336,188_early_13of25.png,A,0,0,Four visible people
+188,counting,a photo of three persons,full_19,20261409,38,10.278,188_full_19.png,B,1,0,Four foreground people and additional people behind
+369,position,a photo of a dining table right of an oven,full_19,20261590,38,10.232,369_full_19.png,A,0,0,Oven and cabinets; no dining table to right
+369,position,a photo of a dining table right of an oven,early_13of25,20261590,38,10.309,369_early_13of25.png,B,0,0,Oven and cabinets; no dining table to right
+451,position,a photo of a donut below a cat,full_19,20261672,38,10.222,451_full_19.png,A,0,1,Donut visibly below cat
+451,position,a photo of a donut below a cat,early_13of25,20261672,38,10.319,451_early_13of25.png,B,0,1,Donut visibly below cat

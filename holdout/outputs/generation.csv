@@ -1,0 +1,49 @@
+prompt_id,tag,prompt,replicate,seed,policy,steps,guidance_steps,unet_evaluations,batch_size,seconds_per_image,image
+459,color_attr,a photo of a yellow skateboard and an orange computer mouse,0,20261680,full_6,6,6,12,1,3.94,459_r0_full_6.png
+459,color_attr,a photo of a yellow skateboard and an orange computer mouse,0,20261680,early_4of8,8,4,12,1,3.852,459_r0_early_4of8.png
+459,color_attr,a photo of a yellow skateboard and an orange computer mouse,0,20261680,early_5of7,7,5,12,1,3.697,459_r0_early_5of7.png
+459,color_attr,a photo of a yellow skateboard and an orange computer mouse,0,20261680,late_4of8,8,4,12,1,3.664,459_r0_late_4of8.png
+477,color_attr,a photo of a brown bed and a pink cell phone,0,20261698,full_6,6,6,12,1,3.611,477_r0_full_6.png
+477,color_attr,a photo of a brown bed and a pink cell phone,0,20261698,early_4of8,8,4,12,1,3.675,477_r0_early_4of8.png
+477,color_attr,a photo of a brown bed and a pink cell phone,0,20261698,early_5of7,7,5,12,1,3.658,477_r0_early_5of7.png
+477,color_attr,a photo of a brown bed and a pink cell phone,0,20261698,late_4of8,8,4,12,1,3.667,477_r0_late_4of8.png
+288,colors,a photo of a white kite,0,20261509,full_6,6,6,12,1,3.622,288_r0_full_6.png
+288,colors,a photo of a white kite,0,20261509,early_4of8,8,4,12,1,3.659,288_r0_early_4of8.png
+288,colors,a photo of a white kite,0,20261509,early_5of7,7,5,12,1,3.653,288_r0_early_5of7.png
+288,colors,a photo of a white kite,0,20261509,late_4of8,8,4,12,1,3.666,288_r0_late_4of8.png
+252,counting,a photo of three cows,0,20261473,full_6,6,6,12,1,3.624,252_r0_full_6.png
+252,counting,a photo of three cows,0,20261473,early_4of8,8,4,12,1,3.662,252_r0_early_4of8.png
+252,counting,a photo of three cows,0,20261473,early_5of7,7,5,12,1,3.661,252_r0_early_5of7.png
+252,counting,a photo of three cows,0,20261473,late_4of8,8,4,12,1,3.689,252_r0_late_4of8.png
+369,position,a photo of a dining table right of an oven,0,20261590,full_6,6,6,12,1,3.626,369_r0_full_6.png
+369,position,a photo of a dining table right of an oven,0,20261590,early_4of8,8,4,12,1,3.663,369_r0_early_4of8.png
+369,position,a photo of a dining table right of an oven,0,20261590,early_5of7,7,5,12,1,3.654,369_r0_early_5of7.png
+369,position,a photo of a dining table right of an oven,0,20261590,late_4of8,8,4,12,1,3.668,369_r0_late_4of8.png
+138,two_object,a photo of a chair and a laptop,0,20261359,full_6,6,6,12,1,3.626,138_r0_full_6.png
+138,two_object,a photo of a chair and a laptop,0,20261359,early_4of8,8,4,12,1,3.658,138_r0_early_4of8.png
+138,two_object,a photo of a chair and a laptop,0,20261359,early_5of7,7,5,12,1,3.657,138_r0_early_5of7.png
+138,two_object,a photo of a chair and a laptop,0,20261359,late_4of8,8,4,12,1,3.669,138_r0_late_4of8.png
+289,colors,a photo of a red dog,0,20261510,full_6,6,6,12,1,3.624,289_r0_full_6.png
+289,colors,a photo of a red dog,0,20261510,early_4of8,8,4,12,1,3.666,289_r0_early_4of8.png
+289,colors,a photo of a red dog,0,20261510,early_5of7,7,5,12,1,3.658,289_r0_early_5of7.png
+289,colors,a photo of a red dog,0,20261510,late_4of8,8,4,12,1,3.68,289_r0_late_4of8.png
+451,position,a photo of a donut below a cat,0,20261672,full_6,6,6,12,1,3.649,451_r0_full_6.png
+451,position,a photo of a donut below a cat,0,20261672,early_4of8,8,4,12,1,3.676,451_r0_early_4of8.png
+451,position,a photo of a donut below a cat,0,20261672,early_5of7,7,5,12,1,3.659,451_r0_early_5of7.png
+451,position,a photo of a donut below a cat,0,20261672,late_4of8,8,4,12,1,3.675,451_r0_late_4of8.png
+7,single_object,a photo of a surfboard,0,20261228,full_6,6,6,12,1,3.631,007_r0_full_6.png
+7,single_object,a photo of a surfboard,0,20261228,early_4of8,8,4,12,1,3.684,007_r0_early_4of8.png
+7,single_object,a photo of a surfboard,0,20261228,early_5of7,7,5,12,1,3.684,007_r0_early_5of7.png
+7,single_object,a photo of a surfboard,0,20261228,late_4of8,8,4,12,1,3.681,007_r0_late_4of8.png
+10,single_object,a photo of a microwave,0,20261231,full_6,6,6,12,1,3.632,010_r0_full_6.png
+10,single_object,a photo of a microwave,0,20261231,early_4of8,8,4,12,1,3.668,010_r0_early_4of8.png
+10,single_object,a photo of a microwave,0,20261231,early_5of7,7,5,12,1,3.659,010_r0_early_5of7.png
+10,single_object,a photo of a microwave,0,20261231,late_4of8,8,4,12,1,3.675,010_r0_late_4of8.png
+188,counting,a photo of three persons,0,20261409,full_6,6,6,12,1,3.634,188_r0_full_6.png
+188,counting,a photo of three persons,0,20261409,early_4of8,8,4,12,1,3.67,188_r0_early_4of8.png
+188,counting,a photo of three persons,0,20261409,early_5of7,7,5,12,1,3.658,188_r0_early_5of7.png
+188,counting,a photo of three persons,0,20261409,late_4of8,8,4,12,1,3.678,188_r0_late_4of8.png
+170,two_object,a photo of a fire hydrant and a train,0,20261391,full_6,6,6,12,1,3.628,170_r0_full_6.png
+170,two_object,a photo of a fire hydrant and a train,0,20261391,early_4of8,8,4,12,1,3.664,170_r0_early_4of8.png
+170,two_object,a photo of a fire hydrant and a train,0,20261391,early_5of7,7,5,12,1,3.664,170_r0_early_5of7.png
+170,two_object,a photo of a fire hydrant and a train,0,20261391,late_4of8,8,4,12,1,3.685,170_r0_late_4of8.png

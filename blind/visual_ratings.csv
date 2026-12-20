@@ -1,0 +1,73 @@
+prompt_id,replicate,label,passed,note
+516,0,A,0,Pink and orange motorcycles; no pink donut
+516,0,B,0,Pink and orange motorcycles; no pink donut
+516,0,C,0,Monochrome motorcycles; no pink donut
+516,0,D,0,Pink and orange motorcycles; no pink donut
+484,0,A,0,Giraffe appears as brown-red flat pattern; no clearly separate red giraffe
+484,0,B,1,Separate red giraffe figure and white handbag
+484,0,C,1,Separate dark-red giraffe figure and white handbag
+484,0,D,1,Separate red giraffe figure and white handbag
+532,0,A,0,Purple umbrella not white; purple backpack absent
+532,0,B,0,Purple umbrella and pink-white bag; colors swapped
+532,0,C,0,Purple umbrella; no white umbrella or clear purple backpack
+532,0,D,0,Purple umbrella and pink-white belongings; requested binding missing
+319,0,A,0,No identifiable orange fruit
+319,0,B,0,Orange fruit with red-orange flesh
+319,0,C,0,Orange fruit pieces with red-orange flesh
+319,0,D,0,Orange fruit with red-orange flesh and orange peel
+331,0,A,1,Recognizable refrigerator with black housing
+331,0,B,1,Recognizable refrigerator with black housing
+331,0,C,1,Recognizable refrigerator with black housing
+331,0,D,0,Ambiguous display shelving; not clearly a black refrigerator
+320,0,A,1,Recognizable clock with clearly green face
+320,0,B,1,Recognizable clock with green face
+320,0,C,0,Mostly gray clock with faint green background accents
+320,0,D,1,Recognizable clock with clearly green face and ring
+253,0,A,0,Two full meters and a visible third cropped meter at right
+253,0,B,0,Multiple meters including a foreground and background device
+253,0,C,0,Two full meters and a visible third cropped meter at right
+253,0,D,0,Only one clearly identifiable meter
+217,0,A,0,Many books in stack and bookshelf
+217,0,B,0,Many books in stack and bookshelf
+217,0,C,0,Many visible books including bookshelf
+217,0,D,0,Many books in stack and bookshelf
+185,0,A,0,More than two ties
+185,0,B,0,More than two ties
+185,0,C,0,More than two ties
+185,0,D,0,More than two ties
+430,0,A,0,Baseball glove only; bear missing
+430,0,B,0,Baseball glove only; bear missing
+430,0,C,0,Baseball glove only; bear missing
+430,0,D,0,Baseball glove only; bear missing
+383,0,A,0,Computer mouse on the bench; not clearly left of it
+383,0,B,0,Computer mouse on the bench; not clearly left of it
+383,0,C,0,Computer mouse on the bench; not clearly left of it
+383,0,D,0,Animal-like mouse beneath frame; required computer mouse missing
+414,0,A,0,Cat-like animal; backpack not clear
+414,0,B,0,Cat next to green bag; no clear below relation
+414,0,C,0,Cat next to green bag; no clear below relation
+414,0,D,0,Cat next to green bag; no clear below relation
+5,0,A,1,Recognizable red suitcase with handle at left edge
+5,0,B,1,Recognizable red suitcase at left edge
+5,0,C,1,Recognizable red suitcase at left edge
+5,0,D,1,Recognizable red suitcase with handle at left edge
+42,0,A,0,Circular patterned image; no identifiable frisbee
+42,0,B,0,Abstract concentric pattern; no identifiable frisbee
+42,0,C,0,Concentric abstract patterns; no identifiable frisbee
+42,0,D,0,Concentric pattern with ornamental loops; no identifiable frisbee
+70,0,A,1,Green apple visible
+70,0,B,1,Green apple visible
+70,0,C,1,Green apple visible
+70,0,D,1,Green apple visible; benchmark only requires at least one
+154,0,A,1,Visible bowl and skis
+154,0,B,1,Visible bowl and skis
+154,0,C,1,Visible bowl and skis
+154,0,D,0,Visible bowl; no recognizable skis
+98,0,A,0,Couch and cushions; no horse
+98,0,B,0,Couch and framed landscape; horse absent
+98,0,C,0,Couch with indistinct horse-like silhouette in framed art; no separate horse
+98,0,D,0,Couch with cropped horse-like shape in picture; no separate horse
+140,0,A,1,Books and upright recognizably tapered baseball bat with lettering
+140,0,B,0,Baseball-like implement and ambiguous page-like texture; no clearly identifiable book
+140,0,C,0,Ball and rod; no clearly identifiable book and bat
+140,0,D,0,Round object and rods; no clearly identifiable book
